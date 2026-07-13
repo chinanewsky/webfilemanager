@@ -148,7 +148,7 @@ chmod +x ./webfilemanager-linux-amd64-v6.9
 使用 `nohup` 让程序在退出终端后继续运行：
 
 ```bash
-nohup ./webfilemanager-linux-amd64-v6.9 -d /data/share -p 65516 -w "强密码" > webfm.log 2>&1 &
+nohup ./webfilemanager-linux-amd64-v6.9 -d /data/share -l /var/log -p 65516 -w '强密码' -g '来宾密码' > webfm.log 2>&1 &
 ```
 
 停止服务：
@@ -175,7 +175,7 @@ kill <对应的PID>
 ```bash
 export WEBFM_ADMIN_PASSWORD="你的管理员强密码"
 export WEBFM_GUEST_PASSWORD="来宾密码"
-./webfilemanager-linux-amd64-v6.9 -d /data/share
+./webfilemanager-linux-amd64-v6.9 -d /data/share -l /var/log -p 65516 
 ```
 
 **Windows（PowerShell）：**
