@@ -40,9 +40,9 @@ Web 云文件管理器是一套**单文件、免安装、开箱即用**的私有
 
 | 项目 | 说明 |
 | --- | --- |
-| Windows 版 | 已用 PyInstaller 打包为 `exe`，**无需安装 Python**，双击即可运行（带图形界面） |
-| Linux 版 | 已打包为可执行程序文件，**无需安装 Python**，命令行运行（无图形界面） |
-| 浏览器 | 建议使用 Chrome / Edge / Firefox 等现代浏览器 |
+| Windows 版 | 双击即可运行（带图形界面） |
+| Linux 版 | 命令行运行（无图形界面） |
+| 浏览器 | 建议使用 Chrome / Edge / 夸克 / Firefox 等现代浏览器 |
 | 默认端口 | `65516`（可修改） |
 
 ---
@@ -366,10 +366,12 @@ A：为避免"退出"被误解为"退出当前播放/预览"，音乐/视频/文
 *文档版本对应程序 v6.9（Windows GUI 版 + Linux 命令行版）。*
 
 #### GUI主界面
-<img width="799" height="630" alt="GUI启动界面" src="https://github.com/user-attachments/assets/6878d029-3139-423e-9f2f-aff2e18a0f34" />
+<img width="802" height="632" alt="GUI启动界面" src="https://github.com/user-attachments/assets/437a304a-715e-4935-bd21-ef8c961b1793" />
+
 
 #### WEB主界面
-<img width="992" height="699" alt="WEB主界面" src="https://github.com/user-attachments/assets/37af9532-2cdf-42d6-b68d-232e22758793" />
+<img width="670" height="500" alt="WEB主界面1" src="https://github.com/user-attachments/assets/8427dd08-538f-42be-b44b-43735e127959" />
+<img width="1232" height="800" alt="WEB主界面2" src="https://github.com/user-attachments/assets/ca51b183-59ec-4f78-b28a-821cfc2eb213" />
 
 
 
